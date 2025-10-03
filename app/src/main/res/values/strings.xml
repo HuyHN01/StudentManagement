@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StudentManageSystem</string>
+    <string name="username">Tên đăng nhập</string>
+    <string name="password">Mật khẩu</string>
+</resources>
